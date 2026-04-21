@@ -1,0 +1,9 @@
+{
+  "status": "stopped",
+  "last_finished_epoch": 3,
+  "global_step": 390,
+  "best_psnr": 23.332527770996094,
+  "latest_checkpoint": "runs\\dea_outdoor_quick\\checkpoints\\latest.pt",
+  "best_checkpoint": "runs\\dea_outdoor_quick\\checkpoints\\best.pt",
+  "interrupt_checkpoint": "runs\\dea_outdoor_quick\\checkpoints\\interrupt.pt"
+}

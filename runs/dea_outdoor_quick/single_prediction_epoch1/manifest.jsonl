@@ -1,0 +1,3 @@
+{"input": "D:\\Projects\\Dip-project\\outdoor\\hazy\\0010_0.95_0.16.jpg", "output": "runs\\dea_outdoor_quick\\single_prediction_epoch1\\0010_0.95_0.16.jpg", "checkpoint": "runs\\dea_outdoor_quick\\checkpoints\\epoch_001.pt"}
+{"input": "D:\\Projects\\Dip-project\\outdoor\\hazy\\0099_0.9_0.16.jpg", "output": "runs\\dea_outdoor_quick\\single_prediction_epoch1\\0099_0.9_0.16.jpg", "checkpoint": "runs\\dea_outdoor_quick\\checkpoints\\epoch_001.pt"}
+{"input": "D:\\Projects\\Dip-project\\outdoor\\hazy\\0099_0.9_0.16.jpg", "output": "runs\\dea_outdoor_quick\\single_prediction_epoch1\\0099_0.9_0.16.jpg", "checkpoint": "runs\\dea_outdoor_quick\\checkpoints\\epoch_001.pt"}
